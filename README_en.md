@@ -27,11 +27,13 @@ Just press a shortcut key, speak, and your voice is converted to text and automa
 Nasu Voice uses Groq's Whisper API for speech recognition.
 
 - You can get a free API key at: https://console.groq.com/
-- Groq offers a free tier. For typical voice input use, it is more than enough.
-  Please check Groq's website for the latest limits. (As of September 2026: up to 28,800 seconds / 8 hours of audio per day)
-- AI Correction (the gpt-oss-120b model) also has its own free tier, which is more than enough for typical use.
-  Please check Groq's website for the latest limits. (As of September 2026: 200,000 tokens/day)
-  If you exceed the limit, AI Correction is simply skipped and the raw Whisper result is pasted instead — voice input itself keeps working without any issues.
+- Groq offers a free tier, but it has limits. As of December 2026, the speech recognition limits are as follows (reaching any one of them stops recognition):
+  - 100 requests per day, 10 requests per minute
+  - 7,200 seconds (2 hours) of audio per day, 1,800 seconds (30 minutes) per hour
+  - Once you reach a limit, voice input is unavailable until the limit resets.
+- AI Correction (the gpt-oss-120b model) also has free-tier limits (as of December 2026: 100 requests and 200,000 tokens per day, 10 requests per minute).
+  If only AI Correction reaches its limit, the raw Whisper result is pasted instead.
+- Please check [Groq's website](https://console.groq.com/docs/rate-limits) for the latest limits.
 - No credit card required. Sign up with an email address or Google account.
 - **Your API key is stored only on your PC.** It is never sent to the developer.
 - Your voice audio is sent to Groq's servers for transcription. It is not sent to the developer.

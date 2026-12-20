@@ -30,7 +30,12 @@ Groq API açarını buradan əldə edə bilərsiniz:
 
 https://console.groq.com/
 
-- Groq-un pulsuz istifadə limiti var. Limitlər dəyişə bilər, ona görə ən yeni məlumat üçün Groq saytını yoxlayın.
+- Groq-un pulsuz istifadə imkanı var, lakin limitlidir. 2026-cı ilin dekabr ayına olan səs tanıma limitləri (hər hansı birinə çatdıqda tanıma dayanır):
+  - Gündə 100 sorğu, dəqiqədə 10 sorğu
+  - Gündə 7 200 saniyə (2 saat), saatda 1 800 saniyə (30 dəqiqə) audio
+  - Limitə çatdıqda, limit yenilənənə qədər səslə yazma işləmir.
+- AI düzəlişinin (gpt-oss-120b modeli) də limiti var (2026-cı ilin dekabr ayına: gündə 100 sorğu və 200 000 token, dəqiqədə 10 sorğu). Yalnız AI düzəlişi limitə çatarsa, Whisper-in nəticəsi olduğu kimi yapışdırılır.
+- Limitlər dəyişə bilər. Ən yeni məlumat üçün [Groq saytını](https://console.groq.com/docs/rate-limits) yoxlayın.
 - API açarınız yalnız sizin kompüterinizdə saxlanılır.
 - Səs tanınması üçün audio Groq serverlərinə göndərilir. Developerə göndərilmir.
 

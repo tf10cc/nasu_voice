@@ -1,5 +1,8 @@
 # Changelog
 
+## Documentation update (2026-12-20)
+- Updated the README to reflect Groq's reduced free-tier limits (no changes to the app; version remains 1.5.0)
+
 ## v1.5.0 (2026-10-07)
 - Added VAD (Voice Activity Detection), which extracts only the speech parts of a recording
 - Silent recordings and silent parts are no longer sent to speech recognition (a countermeasure against text that was never spoken)
