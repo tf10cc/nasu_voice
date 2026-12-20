@@ -43,10 +43,10 @@ https://console.groq.com/
 
 ## Quraşdırma
 
-> Qeyd: Hazırkı installer interfeysi yapon dilindədir. İngilis dili dəstəyi gələcək versiyada planlaşdırılır.
+> Qeyd: Installer yapon və ingilis dillərini dəstəkləyir.
 
-1. `Nasu_Voice_v1.0.0_Setup.exe` faylını buradan yükləyin:
-   https://github.com/tf10cc/nasu_voice/releases/tag/v1.0.0
+1. Ən son `Nasu_Voice_v*_Setup.exe` faylını buradan yükləyin:
+   https://github.com/tf10cc/nasu_voice/releases/latest
 2. Installer faylını işə salın.
 3. Ekrandakı addımları izləyərək quraşdırmanı tamamlayın.
 4. İlk işə salınmada Groq API açarınızı daxil edin.
